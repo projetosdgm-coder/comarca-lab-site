@@ -115,3 +115,26 @@ a.app-card:hover { border-color: var(--tinta); }
 @media (max-width: 420px) {
   .nav li:first-child { display: none; }
 }
+
+/* ===== Guias para a busca do Google (16/12/2026): barulho-do-vizinho, quanto-e-um-alqueire, noisy-neighbor, measure-land-with-iphone ===== */
+.guia .resposta { font-size: 19px; line-height: 1.5; color: #222; margin-top: 18px; }
+.guia .note { margin-top: 18px; }
+.guia h2 { scroll-margin-top: 16px; }
+.tabela-wrap { overflow-x: auto; margin-top: 14px; }
+.tabela { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--linha); font-size: 15px; }
+.tabela th, .tabela td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+.tabela th { font: 600 11.5px var(--mono); letter-spacing: 1px; text-transform: uppercase; color: var(--cinza); background: var(--papel); }
+.tabela td.num { font-family: var(--mono); font-size: 14px; white-space: nowrap; }
+.cta-app { margin-top: 18px; background: #fff; border: 1px solid var(--linha); border-radius: 18px; padding: 22px; display: flex; gap: 18px; align-items: flex-start; }
+.cta-app .icon { width: 72px; height: 72px; flex: none; border-radius: 22%; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.cta-app h3 { margin: 0; }
+.cta-app p { font-size: 15px; color: #444; margin-top: 6px; }
+.cta-app .badge { text-decoration: none; margin-top: 14px; }
+.faq h3 { margin-top: 22px; }
+.veja { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--linha); font-size: 16px; }
+.fontes { font-size: 14px; }
+.fontes li { word-break: break-word; }
+@media (max-width: 760px) {
+  .cta-app { flex-direction: column; }
+  .guia .resposta { font-size: 18px; }
+}
