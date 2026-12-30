@@ -99,7 +99,7 @@ const A = [.2,.42,.15,.6,.3,.8,.45,1,.35,.7,.25,.55,.18,.38,.16], B = [.45,.18,.
 document.querySelector(".barulho .cena").innerHTML = A.map((a, i) => `<i style="--i:${(i * 7) % 11};--a:${a};--b:${B[i]}"></i>`).join("");
 // Medição sem cookie: o link leva o nome da campanha para a Apple. PT é o código da conta (App Store Connect, Campaigns).
 // Bio do Instagram: /links/?de=ig   Bio do TikTok: /links/?de=tt
-const PT = "";
+const PT = "129937564";
 const de = { ig: "bio-ig", tt: "bio-tt" }[new URLSearchParams(location.search).get("de")] || "bio";
 if (PT) document.querySelectorAll("[data-app]").forEach((a) => { a.href = `https://apps.apple.com/br/app/id${a.dataset.app}?pt=${PT}&ct=${de}&mt=8`; });
 // Quem abre no Android não consegue baixar ainda: o cartão avisa em vez de mandar para a App Store.
